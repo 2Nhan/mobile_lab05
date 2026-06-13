@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FF9D84FF</color>
+    <color name="purple_500">#FF6048D8</color>
+    <color name="purple_700">#FF34216F</color>
+    <color name="teal_200">#FF48D7C9</color>
+    <color name="teal_700">#FF08766E</color>
+    <color name="quest_gold">#FFFFC857</color>
+    <color name="quest_green">#FF48C78E</color>
+    <color name="quest_orange">#FFFF8F3D</color>
+    <color name="quest_ink">#FF1B1F3B</color>
+    <color name="quest_panel">#FFFFFFFF</color>
+    <color name="quest_bg">#FFF7F3EA</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
